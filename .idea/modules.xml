@@ -2,8 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/JAVA-1-LOCKS-AND-CONDITIONS.iml" filepath="$PROJECT_DIR$/.idea/JAVA-1-LOCKS-AND-CONDITIONS.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Synchronized/Synchronized.iml" filepath="$PROJECT_DIR$/Synchronized/Synchronized.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/JAVA-2-COMPARABLE-COMPARATOR.iml" filepath="$PROJECT_DIR$/.idea/JAVA-2-COMPARABLE-COMPARATOR.iml" />
     </modules>
   </component>
 </project>
